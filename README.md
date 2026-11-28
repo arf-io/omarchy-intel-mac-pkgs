@@ -1,3 +1,9 @@
+# Omarchy Intel Mac packages
+
+This fork packages the Intel Mac runtime and drivers for [OMACARCHY](https://github.com/arf-io/omarchy-intel-mac). The runtime recipe downloads a checksummed archive of the exact tested fork revision. Driver recipes live under `pkgbuilds/`, including the KaiT2en integration, Target Disk Mode, Broadcom firmware tools, APFS, Cirrus audio, graphics, and power management. The existing FaceTime HD driver and on-device firmware fetcher come from the package upstream.
+
+On x86_64 Arch, run `makepkg -s` in the desired package directory. The local ISO builder includes an offline driver mirror. This source repository does not configure a binary update channel on installed Macs.
+
 # Omarchy Package Repository
 
 Recipes and tooling for the packages Omarchy ships from
